@@ -35,3 +35,4 @@
 /Users/mauricio/Documents/proto/PokemonGrpcServer/obj/Debug/net10.0/PokemonGrpcServer.pdb
 /Users/mauricio/Documents/proto/PokemonGrpcServer/obj/Debug/net10.0/PokemonGrpcServer.genruntimeconfig.cache
 /Users/mauricio/Documents/proto/PokemonGrpcServer/obj/Debug/net10.0/ref/PokemonGrpcServer.dll
+/Users/mauricio/Documents/proto/PokemonGrpcServer/obj/Debug/net10.0/PokemonGrpcServer.sourcelink.json
